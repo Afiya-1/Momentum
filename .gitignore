@@ -1,0 +1,25 @@
+## ---------- .NET / Backend ----------
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Development.json
+appsettings.*.local.json
+
+## ---------- Angular / Frontend ----------
+node_modules/
+dist/
+.angular/
+*.log
+npm-debug.log*
+
+## ---------- Docker ----------
+*.env
+.env.local
+
+## ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

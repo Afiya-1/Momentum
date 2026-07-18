@@ -1,0 +1,16 @@
+version: '3.9'
+services:
+  postgres:
+    image: postgres:16
+    container_name: momentum-postgres
+    environment:
+      POSTGRES_USER: momentum
+      POSTGRES_PASSWORD: momentum123
+      POSTGRES_DB: momentumdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - momentum-pgdata:/var/lib/postgresql/data
+
+volumes:
+  momentum-pgdata:
